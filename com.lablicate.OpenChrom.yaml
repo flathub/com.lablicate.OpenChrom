@@ -31,15 +31,15 @@ modules:
   - type: archive
     only-arches:
     - x86_64
-    url: https://products.lablicate.com/openchrom/1.6.44/openchrom_linux.x86_64_1.6.44.tar.gz
-    sha256: bd8e8c7c995bbc25ce681828083ecb68684d70173efe5ca56c47fe150843676b
+    url: https://products.lablicate.com/openchrom/1.6.45/openchrom_linux.x86_64_1.6.45.tar.gz
+    sha256: f80498f1c9e9edb615370fe49ba1c688e3271669480aaf2e224c6c7a722f80a0
     strip-components: 0
     dest: openchrom
   - type: archive
     only-arches:
     - aarch64
-    url: https://products.lablicate.com/openchrom/1.6.44/openchrom_linux.aarch64_1.6.44.tar.gz
-    sha256: 7cb8f9e531aa8b95ef7754f07d548d0c93965b26640045b0e76fb7f873c97865
+    url: https://products.lablicate.com/openchrom/1.6.45/openchrom_linux.aarch64_1.6.45.tar.gz
+    sha256: 04ac7983c0799f26e49fdc282c394e92d2f92637fa209c3e429cedd7a57df231
     strip-components: 0
     dest: openchrom
   - type: file
